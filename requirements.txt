@@ -1,0 +1,5 @@
+# Python 3.11 (tested with 3.11.9)
+numpy==2.4.4
+pandas==3.0.2
+PyYAML==6.0.3        # Duck dataset (answer.yaml, truth.yaml)
+psutil==7.2.2        # optional: exp5 records the machine's cores, RAM and power state
